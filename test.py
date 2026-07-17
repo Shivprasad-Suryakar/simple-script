@@ -1,1 +1,1 @@
-echo " Hello WORld " 
+print("Hello, World!")
