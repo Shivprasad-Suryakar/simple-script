@@ -1,1 +1,1 @@
-print " Hello WORld " 
+echo " Hello WORld " 
